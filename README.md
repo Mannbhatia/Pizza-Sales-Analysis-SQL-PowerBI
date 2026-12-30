@@ -73,7 +73,8 @@ The following business questions were explored:
 
 A Power BI report was developed to present pizza sales performance and make business insights easier to understand through interactive data visualizations.
 
-<img width="905" height="509" alt="Pizza_sales_report_overview" src="https://github.com/user-attachments/assets/b94c8691-1850-4d3c-88a8-50df3e2ea875" />
+<img width="902" height="512" alt="Pizza_Sales_Report_Overview" src="https://github.com/user-attachments/assets/2c5c016f-6516-4291-a8bc-47203a64482e" />
+
 
 ## Project Objective
 
